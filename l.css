@@ -132,8 +132,8 @@ header marquee {
 
 .gallery img {
     width: 100%;
-    max-width: 170px;
-    height: 110px;
+    max-width: 150px;
+    height: 90px;
     object-fit: cover;
     border-radius: 8px;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
@@ -191,4 +191,36 @@ footer {
     font-size: 2.6rem;
     font-weight: bold; 
     font-style: italic; 
+}
+ #honey-game-section {
+    text-align: center;
+    margin-top: 30px;
+}
+
+#honey-game-section canvas {
+    border: 2px solid black;
+    background-color: yellow;
+    display: block;
+    margin: 20px auto;
+}
+
+#honey-game-section .controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+#honey-game-section .btn {
+    padding: 20px;
+    font-size: 20px;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+#honey-game-section p {
+    font-size: 20px;
+    margin: 10px 0;
 }
